@@ -61,6 +61,16 @@ This creates a `music-mcp.dxt` file that can be installed directly in Claude Des
 
 **Note**: The `.dxt` file is not included in the repository as it's a build artifact. Users who want the Desktop Extension should build it themselves using the instructions above.
 
+## Quick Start with Claude Code
+
+Add music control to [Claude Code](https://docs.anthropic.com/en/docs/claude-code) with a single command:
+
+```bash
+claude mcp add music -- npx @pedrocid/music-mcp@latest
+```
+
+That's it -- Claude Code will now have access to all music control tools.
+
 ## Configuration
 
 ### Claude Desktop Configuration
