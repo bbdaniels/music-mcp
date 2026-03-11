@@ -1,0 +1,19 @@
+# music-mcp
+
+> MCP server for controlling Apple Music on macOS via AppleScript.
+
+## What It Does
+Gives AI assistants full control over the Apple Music app: playback, search, playlists, and queue management. macOS only.
+
+## Install
+```bash
+claude mcp add music -- npx @pedrocid/music-mcp@latest
+```
+
+## Tools
+- **info** -- Get diagnostic info about the MCP server and Music app status.
+- **execute_music_command** -- Control playback (play, pause, next, previous, toggle), volume, position, shuffle, repeat, and track ratings.
+- **get_music_info** -- Retrieve current track metadata, playback status, queue contents, or library statistics.
+- **search_music** -- Search the music library by track, album, artist, or playlist.
+- **manage_playlist** -- Create, rename, delete playlists; add/remove tracks; list playlists or get playlist tracks.
+- **queue_music** -- View, add to, play, or clear the up-next queue; play a playlist with optional shuffle.
